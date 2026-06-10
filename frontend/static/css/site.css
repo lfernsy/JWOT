@@ -10,10 +10,12 @@ html, body, h1, p {
 }
 body {
 	font-family: Verdana, "Helvetica Neue", Arial, Helvetica, sans-serif;
-	background-color: #eee;
+	color: f8f8f8;
+	background-color: #222;
 	font-size: 75%;
 	line-height: 1.5;
 	padding-left: 2em;
+	radius: 4px;
 }
 .span-14 {
 	max-width: 550px;
@@ -37,8 +39,8 @@ h1 {
 	}
 }
 .content_set {
-	background-color: #DDDDDD;
-	border: 1px solid #AAAAAA;
+	background-color: #444;
+	border: 1px solid #777;
 	margin-bottom: 1em;
 	padding-bottom: 0.3em;
 }
@@ -47,13 +49,13 @@ h1 {
 	padding: 0.2em 0.5em;
 }
 .content_set_title {
-	background-color: #eee;
+	background-color: #333;
 	display: inline-block;
 	font-size: 120%;
 	margin-left: 1px;
 	margin-top: 1px;
 	padding: 0.1em 0.5em;
-	color: #222;
+	color: #eee;
 }
 .set_description {
 	font-size: 80%;
